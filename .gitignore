@@ -1,0 +1,25 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+## VS Code / IDE
+.vs/
+.vscode/
+*.swp
+*~
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## User-specific
+appsettings.Development.json

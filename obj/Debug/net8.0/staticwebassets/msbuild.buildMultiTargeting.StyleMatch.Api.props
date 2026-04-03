@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../build/StyleMatch.Api.props" />
-</Project>
